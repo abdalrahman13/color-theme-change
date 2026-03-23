@@ -1,0 +1,36 @@
+
+.container {
+  background-color: #eee;
+  padding: 15px;
+  display: flex;
+  margin: 40px auto;
+  justify-content: space-between;
+}
+.container div {
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: 0.3s;
+}
+.container div:hover {
+  opacity: 1;
+}
+.container .red {
+  background-color: red;
+}
+.container .green {
+  background-color: green;
+}
+.container .blue {
+  background-color: blue;
+}
+.container .black {
+  background-color: black;
+}
+.show {
+  width: 600px;
+  height: 300px;
+  max-width: 90%;
+  margin: 30px auto;
+}
